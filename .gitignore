@@ -1,0 +1,22 @@
+# large inputs and intermediates, recreated by reproduce.sh
+.venv/
+data/
+ckpt/
+emb/
+emb_*/
+# run logs and local helpers
+logs/
+guard.sh
+__pycache__/
+# bootstrap resamples of the ablation, seed and input-length probes (not read by the report)
+results/boot_*/
+results_bmmc/boot_*/
+# report: only the LaTeX source, the bibliography, the generated tables, the figure PDFs and the compiled report are tracked
+report/*
+!report/report.tex
+!report/report.pdf
+!report/ref.bib
+!report/tables/
+!report/figs/
+report/figs/*
+!report/figs/fig_*.pdf

@@ -1,0 +1,11 @@
+check,n,max_abs_diff,min_cosine,exact_match_fraction,same_gene_set_fraction,differences_are_ties_only,note,mean_centred_cosine
+UCE 4-layer forward vs reference model.py,8,0.0,1.0,,,,,
+UCE 33-layer forward vs reference model.py,8,0.0,1.0,,,,,
+Geneformer rank tokens vs released rank_genes (500 cells),500,,,1.0,1.0,True,,
+"Geneformer: data genes mapped to a duplicated Ensembl id (released code sums them, ours keeps both)",0,,,,,,,
+"scGPT forward: released TransformerModel._encode vs ours, same tokens (500 cells)",500,6.67572021484375e-06,0.9999997615814209,,,,encoder tensors missing when loading the checkpoint into the released class: 0,
+"scGPT input pipeline: mean-pooled, ours vs released order",500,,0.7402282953262329,,,,,0.9234793186187744
+"scGPT input pipeline: mean-pooled, two samplings, our order",500,,0.7205830216407776,,,,,0.9228532910346985
+"scGPT input pipeline: mean-pooled, two samplings, released order",500,,0.7605444192886353,,,,,0.9242828488349915
+"scGPT input pipeline: cls, ours vs released order",500,,0.7836934328079224,,,,,0.9602769613265991
+"scGPT input pipeline: cls, two samplings, our order",500,,0.8063139915466309,,,,,0.9596930742263794

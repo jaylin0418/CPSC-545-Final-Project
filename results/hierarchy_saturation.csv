@@ -1,0 +1,10 @@
+model,level,blocks,saturation_layer
+scgpt,l1,12,4
+scgpt,l2,12,8
+scgpt,l3,12,7
+geneformer,l1,12,1
+geneformer,l2,12,5
+geneformer,l3,12,6
+uce33,l1,33,12
+uce33,l2,33,22
+uce33,l3,33,22
